@@ -1,0 +1,9 @@
+/source/*
+!/source/build.py
+!/source/pack.py
+!/source/page.txt
+!/source/names.tmp
+!/source/verify.js
+!/source/osm/
+/source/osm/*
+!/source/osm/*.json
